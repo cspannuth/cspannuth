@@ -25,9 +25,9 @@ I currently serve as a **Teaching Assistant for Web Application Development**, w
 
 My interests are primarily in:
 
-• **Backend and systems engineering** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • **Full-stack application development**  
-• **Databases and distributed systems** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • **Developer tooling and infrastructure**  
-• **Applied AI and agent-based software** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • **Networking and cybersecurity**
+• **Full-stack application development** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • **Embedded Systems Development**  
+• **Databases and distributed systems** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • **Applied AI and agent-based software** 
+• **Automation & Software Testing** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • **Networking and cybersecurity**
 
 </div>
 
